@@ -1,0 +1,22 @@
+RETROSPECTIVA - como personalizar
+
+1. Abra index.html em um editor de texto e edite o bloco DADOS (perto do fim do arquivo):
+   nomes, data de início, músicas, capítulos/stories, cartões de 'Sobre o casal', mensagens e assinatura.
+2. Coloque as fotos na pasta fotos/ e aponte cada momento para elas, por exemplo:
+   foto: "fotos/primeiro-encontro.jpg"
+   Escreva também o campo alt, descrevendo a foto em uma frase (é o que leitores de tela leem).
+   Dica: reduza as fotos para uns 1200 px de largura antes de usar, para o site carregar rápido.
+3. Para ter música, coloque os arquivos em musica/ e preencha cada faixa em musicas, por exemplo: arquivo: "musica/nossa-musica.mp3"
+   O navegador só toca depois que a pessoa aperta o botão "Tocar música".
+4. Para testar, abra o index.html no navegador. Para colocar no ar, suba a pasta inteira
+   em um serviço de hospedagem estática (Netlify, GitHub Pages, Vercel).
+
+5. Faixa sem arquivo de música: o player roda em modo prévia (sem som). Ao preencher musica, ele toca de verdade.
+
+6. Fotos: foto-NN.jpg (tela cheia nos stories) e mini-NN.jpg (miniatura). Para trocar uma foto, substitua os dois arquivos com o mesmo nome. Para adicionar, copie uma linha de momentos e aponte foto e mini para os novos arquivos.
+
+7. Pokémon dançando: ficam em pokemon/ (sprites da PokeAPI). Para trocar, mude nome e arquivos em 'pokemons' (o .gif é o animado e o .png é o parado). Apague uma linha para ter menos Pokémon.
+
+8. Faixa com tema dourado: em musicas, a linha com 'ouro: true' deixa o site dourado e solta fogos de artifício em ASCII enquanto ela toca; volta ao normal quando acaba ou quando troca de faixa.
+
+9. Faixa de Natal: em musicas, a linha com 'natal: true' deixa o site vermelho e verde, mostra uma árvore em ASCII com luzes piscando e solta neve enquanto toca.
